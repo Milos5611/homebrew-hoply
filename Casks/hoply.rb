@@ -1,6 +1,6 @@
 cask "hoply" do
-  version "1.8.0"
-  sha256 "06333e527b382d949102edc2da61592e1b7109941317964ce596445e6739b0db"
+  version "1.8.1"
+  sha256 "7478640762665838e76fbaa34e4f5809062f8f87b6f2a5a41ef6bd4e0105c38a"
 
   url "https://github.com/Milos5611/hoply/releases/download/v#{version}/Hoply-#{version}.dmg"
   name "Hoply"
